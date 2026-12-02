@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1136 943" width="1136" height="943">
+  <!-- bubbles -->
+  <circle cx="900" cy="290" r="150" fill="#9333ea" opacity=".75"/>
+  <circle cx="270" cy="500" r="140" fill="#7c3aed" opacity=".6"/>
+  <!-- main window -->
+  <rect x="220" y="85" width="410" height="270" rx="12" fill="#6d28d9"/>
+  <g fill="#fff"><circle cx="570" cy="97" r="4"/><circle cx="586" cy="97" r="4"/><circle cx="602" cy="97" r="4"/></g>
+  <g stroke="#e9d5ff" stroke-width="7" stroke-linecap="round">
+    <line x1="255" y1="130" x2="470" y2="130"/><line x1="255" y1="158" x2="470" y2="158"/><line x1="255" y1="186" x2="355" y2="186"/>
+    <line x1="255" y1="285" x2="470" y2="285"/><line x1="255" y1="313" x2="355" y2="313"/>
+  </g>
+  <rect x="490" y="125" width="125" height="125" rx="6" fill="none" stroke="#fff" stroke-width="5"/>
+  <circle cx="552" cy="188" r="38" fill="none" stroke="#fff" stroke-width="5"/>
+  <circle cx="538" cy="178" r="4" fill="#fff"/><circle cx="566" cy="178" r="4" fill="#fff"/>
+  <path d="M536 200 C546 214 560 214 570 200" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="255" y="250" font-family="Consolas, monospace" font-size="52" fill="#fff">&lt;/&gt;</text>
+  <!-- html window -->
+  <rect x="98" y="285" width="235" height="190" rx="8" fill="#7c3aed"/>
+  <rect x="98" y="285" width="235" height="190" rx="8" fill="#6d28d9" opacity=".6"/>
+  <text x="165" y="410" font-family="Arial, sans-serif" font-size="40" fill="#fff">HTML</text>
+  <g stroke="#e9d5ff" stroke-width="6" stroke-linecap="round"><line x1="115" y1="310" x2="200" y2="310"/><line x1="115" y1="335" x2="170" y2="335"/><line x1="115" y1="445" x2="215" y2="445"/></g>
+  <!-- braces bubble -->
+  <rect x="800" y="215" width="200" height="130" rx="14" fill="#a855f7"/>
+  <text x="830" y="300" font-family="Consolas, monospace" font-size="70" fill="#fff">{</text>
+  <path d="M900 250 C885 235 865 255 900 290 C935 255 915 235 900 250 Z" fill="#fff"/>
+  <text x="945" y="300" font-family="Consolas, monospace" font-size="70" fill="#fff">}</text>
+  <!-- gear -->
+  <circle cx="735" cy="225" r="30" fill="none" stroke="#a5b4fc" stroke-width="14" stroke-dasharray="10 8"/>
+  <!-- monitor -->
+  <rect x="355" y="318" width="145" height="170" rx="6" fill="#eef2ff"/>
+  <circle cx="405" cy="388" r="9" fill="#6d28d9"/>
+  <rect x="405" y="488" width="30" height="55" fill="#c7d2fe"/>
+  <!-- laptop -->
+  <path d="M545 445 L720 445 L725 545 L575 548 Z" fill="#eef2ff"/>
+  <circle cx="632" cy="495" r="8" fill="#6d28d9"/>
+  <!-- desk -->
+  <rect x="305" y="548" width="645" height="18" rx="9" fill="#c7d2fe"/>
+  <path d="M345 566 C300 660 305 770 320 830" stroke="#c7d2fe" stroke-width="14" fill="none"/>
+  <path d="M900 566 C945 660 930 770 915 830" stroke="#c7d2fe" stroke-width="14" fill="none"/>
+  <path d="M470 566 C430 660 440 770 450 830" stroke="#c7d2fe" stroke-width="12" fill="none"/>
+  <!-- cables -->
+  <path d="M385 520 C400 720 700 760 770 560" stroke="#60a5fa" stroke-width="3" fill="none" opacity=".8"/>
+  <circle cx="525" cy="765" r="22" fill="#a855f7"/><circle cx="695" cy="650" r="22" fill="#a855f7"/>
+  <!-- floor -->
+  <rect x="290" y="830" width="665" height="46" rx="23" fill="#4c1d95"/>
+
+  <!-- man standing -->
+  <g>
+    <!-- legs -->
+    <path d="M745 585 L735 800 L790 800 L810 600 Z" fill="#1e1b2e"/>
+    <path d="M800 590 L835 800 L890 795 L870 585 Z" fill="#1e1b2e"/>
+    <path d="M735 800 L790 800 L800 835 L720 835 Z" fill="#4c1d95"/>
+    <path d="M835 800 L890 795 L905 830 L830 835 Z" fill="#4c1d95"/>
+    <!-- torso -->
+    <path d="M735 400 C760 370 840 365 868 410 L880 590 L740 595 Z" fill="#5b5be0"/>
+    <g stroke="#7c7cf0" stroke-width="4" opacity=".7"><line x1="745" y1="450" x2="872" y2="450"/><line x1="745" y1="495" x2="876" y2="495"/><line x1="742" y1="540" x2="878" y2="540"/></g>
+    <!-- arms -->
+    <path d="M740 420 C705 460 690 505 700 535 L735 545 C740 510 755 470 775 440 Z" fill="#5b5be0"/>
+    <path d="M700 535 L745 548 L740 560 L690 545 Z" fill="#d79a68"/>
+    <path d="M860 420 C885 470 880 520 850 545 L825 530 C845 500 840 460 830 435 Z" fill="#5b5be0"/>
+    <!-- neck/head -->
+    <rect x="787" y="335" width="34" height="45" fill="#c68a5b"/>
+    <circle cx="805" cy="300" r="55" fill="#d79a68"/>
+    <path d="M752 305 C758 365 785 378 806 378 C832 378 855 360 858 305 C845 330 830 338 806 338 C782 338 766 330 752 305 Z" fill="#241c19"/>
+    <path d="M750 295 C742 235 785 215 815 218 C855 222 868 255 858 295 C848 262 825 252 790 258 C770 262 760 275 750 295 Z" fill="#1f1a18"/>
+    <circle cx="785" cy="305" r="5" fill="#1f1a18"/><circle cx="828" cy="305" r="5" fill="#1f1a18"/>
+    <path d="M790 345 C800 352 812 352 822 345" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

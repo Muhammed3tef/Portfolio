@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <clipPath id="circ"><circle cx="512" cy="512" r="490"/></clipPath>
+  </defs>
+  <circle cx="512" cy="512" r="490" fill="#8143a8"/>
+  <g clip-path="url(#circ)">
+    <!-- hoodie -->
+    <path d="M60 1024 C90 800 250 730 420 700 L604 700 C774 730 934 800 964 1024 Z" fill="#2b3548"/>
+    <path d="M300 720 C340 690 420 670 512 670 C604 670 684 690 724 720 C690 800 600 850 512 850 C424 850 334 800 300 720 Z" fill="#232c3d"/>
+    <!-- neck -->
+    <path d="M410 600 L410 760 C410 810 470 850 512 850 C554 850 614 810 614 760 L614 600 Z" fill="#c68a5b"/>
+    <path d="M410 640 C450 700 574 700 614 640 L614 680 C574 740 450 740 410 680 Z" fill="#b57a4d"/>
+    <!-- hoodie strings -->
+    <rect x="372" y="830" width="24" height="194" rx="12" fill="#f1f1f1"/>
+    <rect x="628" y="830" width="24" height="194" rx="12" fill="#f1f1f1"/>
+    <!-- ears -->
+    <ellipse cx="268" cy="440" rx="42" ry="58" fill="#c68a5b"/>
+    <ellipse cx="756" cy="440" rx="42" ry="58" fill="#c68a5b"/>
+    <!-- face -->
+    <path d="M280 360 C280 200 400 140 512 140 C624 140 744 200 744 360 L744 480 C744 620 640 700 512 700 C384 700 280 620 280 480 Z" fill="#d79a68"/>
+    <!-- hair -->
+    <path d="M262 400 C240 220 340 90 520 90 C700 90 790 210 764 400 C756 330 730 280 690 250 C620 290 520 270 430 230 C380 260 330 300 262 400 Z" fill="#1f1a18"/>
+    <!-- beard -->
+    <path d="M282 440 C290 560 330 690 512 706 C694 690 734 560 742 440 C720 500 690 540 650 560 C620 540 580 534 512 534 C444 534 404 540 374 560 C334 540 304 500 282 440 Z" fill="#241c19"/>
+    <!-- mouth -->
+    <path d="M440 580 C470 640 554 640 584 580 C560 596 464 596 440 580 Z" fill="#fff"/>
+    <path d="M462 604 C480 634 544 634 562 604 C540 614 484 614 462 604 Z" fill="#d6525e"/>
+    <!-- nose -->
+    <path d="M488 470 C500 492 524 492 536 470" stroke="#b57a4d" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <!-- eyes (happy) -->
+    <path d="M370 395 C392 365 432 365 454 395" stroke="#1f1a18" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M570 395 C592 365 632 365 654 395" stroke="#1f1a18" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <!-- eyebrows -->
+    <path d="M360 330 C390 308 430 308 458 326" stroke="#1f1a18" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M566 326 C594 308 634 308 664 330" stroke="#1f1a18" stroke-width="22" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

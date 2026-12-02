@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1068 1000" width="1068" height="1000">
+  <!-- code window -->
+  <g transform="translate(40 30)">
+    <path d="M60 170 L360 20 L360 330 L60 480 Z" fill="#a855c7" transform="translate(0 0)"/>
+    <path d="M60 170 L360 20 L360 70 L60 220 Z" fill="#3f4f57"/>
+    <g stroke="#6b2b87" stroke-width="10" stroke-linecap="round" opacity=".7">
+      <line x1="100" y1="240" x2="200" y2="190"/><line x1="220" y1="180" x2="320" y2="130"/>
+      <line x1="100" y1="290" x2="260" y2="210"/><line x1="100" y1="340" x2="180" y2="300"/>
+      <line x1="200" y1="290" x2="320" y2="230"/><line x1="100" y1="390" x2="300" y2="290"/>
+      <line x1="100" y1="440" x2="220" y2="380"/>
+    </g>
+  </g>
+  <!-- code tag -->
+  <path d="M365 130 L475 70 L475 165 L365 215 Z" fill="#3f4f57"/>
+  <text x="385" y="165" font-family="Consolas, monospace" font-size="46" fill="#fff" transform="rotate(-24 385 165)">&lt;/&gt;</text>
+
+  <!-- desk -->
+  <path d="M245 520 L450 395 L785 590 L580 715 Z" fill="#3f545c"/>
+  <path d="M245 520 L580 715 L580 745 L245 550 Z" fill="#2f3f46"/>
+  <path d="M580 715 L785 590 L785 620 L580 745 Z" fill="#37484f"/>
+  <rect x="245" y="545" width="16" height="225" fill="#2f3f46"/>
+  <rect x="570" y="735" width="16" height="225" fill="#2f3f46"/>
+  <rect x="768" y="610" width="16" height="225" fill="#2f3f46"/>
+
+  <!-- chair -->
+  <path d="M660 300 C735 320 770 420 745 530 L690 520 C700 440 690 370 660 300 Z" fill="#6b3a86"/>
+
+  <!-- man: legs -->
+  <path d="M440 670 L470 760 L420 785 L400 765 L430 700 Z" fill="#26323a"/>
+  <path d="M510 700 L545 790 L490 830 L470 810 L500 735 Z" fill="#26323a"/>
+  <ellipse cx="415" cy="772" rx="48" ry="22" fill="#3a4c55" transform="rotate(-20 415 772)"/>
+  <ellipse cx="505" cy="820" rx="48" ry="22" fill="#3a4c55" transform="rotate(-20 505 820)"/>
+  <!-- torso -->
+  <path d="M555 355 C600 310 690 320 715 380 L722 505 L660 515 L590 505 Z" fill="#b564d4"/>
+  <path d="M640 330 C690 330 720 380 722 430 L722 505 L690 505 C700 440 680 380 640 330 Z" fill="#9a4ab9"/>
+  <!-- arm -->
+  <path d="M575 380 C555 420 525 470 505 485 L520 520 C560 500 600 440 625 395 Z" fill="#d79a68"/>
+  <path d="M545 440 C575 395 600 370 625 365 C640 400 620 430 585 470 Z" fill="#b564d4"/>
+  <!-- neck + head -->
+  <rect x="610" y="285" width="34" height="40" fill="#c68a5b"/>
+  <circle cx="618" cy="250" r="52" fill="#d79a68"/>
+  <!-- beard -->
+  <path d="M570 255 C575 310 600 322 622 322 C650 322 668 300 668 255 C655 275 640 280 618 278 C596 280 582 275 570 255 Z" fill="#241c19"/>
+  <!-- hair -->
+  <path d="M566 245 C560 190 600 175 625 178 C660 180 680 210 670 250 C660 225 640 215 600 222 C585 228 575 236 566 245 Z" fill="#1f1a18"/>
+  <!-- eye + smile -->
+  <circle cx="590" cy="252" r="5" fill="#1f1a18"/>
+  <path d="M586 288 C600 296 616 296 626 288" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- laptop -->
+  <path d="M405 440 L470 405 L605 475 L540 515 Z" fill="#e8e8ee"/>
+  <path d="M405 440 L405 525 L540 600 L540 515 Z" fill="#f4f4f8"/>
+  <circle cx="470" cy="500" r="14" fill="#9aa3ad" transform="rotate(30 470 500)"/>
+  <path d="M470 405 L605 475 L610 490 L540 530 Z" fill="#d6d6de"/>
+
+  <!-- cup + notebook -->
+  <path d="M665 520 L715 515 L710 595 L670 595 Z" fill="#fff"/>
+  <path d="M668 545 L712 543 L710 590 L672 590 Z" fill="#a855c7"/>
+  <path d="M535 625 L655 600 L665 640 L545 665 Z" fill="#fff"/>
+  <path d="M545 650 L665 628 L668 645 L548 668 Z" fill="#5c2b78"/>
+
+  <!-- plant -->
+  <ellipse cx="860" cy="790" rx="60" ry="25" fill="#e5e5ea"/>
+  <path d="M830 730 L890 730 L880 810 C875 825 845 825 840 810 Z" fill="#2f3f46"/>
+  <path d="M860 735 C830 700 800 650 810 610 C850 640 860 690 860 735 Z" fill="#a855c7"/>
+  <path d="M862 735 C860 680 880 620 915 590 C930 640 905 700 862 735 Z" fill="#8a3fae"/>
+  <path d="M858 735 C820 735 785 700 800 650 C840 660 860 700 858 735 Z" fill="#b66fd3"/>
+  <path d="M866 735 C900 720 950 690 965 640 C925 630 880 660 866 735 Z" fill="#9d4cc0"/>
+</svg>
